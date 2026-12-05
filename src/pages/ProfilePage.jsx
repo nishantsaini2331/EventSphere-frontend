@@ -1,5 +1,6 @@
 import EventCard from "@/components/events/EventCard";
 import TicketPassCard from "@/components/events/TicketPassCard";
+import EditProfileForm from "@/components/profile/EditProfileForm";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import api from "@/lib/axios";
@@ -459,7 +460,7 @@ export default function ProfilePage() {
           </div>
         )}
 
-        {tab === "edit" && <h1>Edit</h1>}
+        {tab === "edit" && <EditProfileForm/>}
       </section>
     </div>
   );
